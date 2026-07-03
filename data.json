@@ -1,0 +1,155 @@
+{
+  "sessions": {
+    "USER_1": {
+      "updatedAt": "2026-07-03T14:24:42.825Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "hi, can u suggest some good earbuds"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_01Kzzr8goa298wuEJXAXFhYQ",
+              "name": "search_products",
+              "input": {
+                "query": "earbuds"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "[{\"id\":\"p1\",\"title\":\"Wireless Earbuds Pro\",\"price\":2499,\"inStock\":true,\"category\":\"electronics\"}]",
+              "tool_use_id": "toolu_01Kzzr8goa298wuEJXAXFhYQ"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": "what is the retun policy of this product?"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_015QRcwofjerDP7PKWu3THg7",
+              "name": "get_return_policy",
+              "input": {},
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "\"Items can be returned within 7 days of delivery if unused and in original packaging. Refunds are processed in 3-5 business days to the original payment method.\"",
+              "tool_use_id": "toolu_015QRcwofjerDP7PKWu3THg7"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": "and the warranty of this product"
+        },
+        {
+          "role": "user",
+          "content": "check product details if it has warranty information"
+        },
+        {
+          "role": "user",
+          "content": ""
+        },
+        {
+          "role": "user",
+          "content": "hi"
+        },
+        {
+          "role": "user",
+          "content": "no problem thanks"
+        },
+        {
+          "role": "user",
+          "content": " can u find me the order details of ord450"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_01EiNhFLDY9Tpcq1zKQdhCN5",
+              "name": "get_order_status",
+              "input": {
+                "orderId": "ord450"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"Order not found\"}",
+              "tool_use_id": "toolu_01EiNhFLDY9Tpcq1zKQdhCN5"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "I'm sorry, but the order **ord450** was not found in our system. Could you please double-check the order ID? Make sure it's correct and try again. If you need further assistance, feel free to ask!"
+        },
+        {
+          "role": "user",
+          "content": "ORD456"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "tool_use",
+              "id": "toolu_01GcNT6PAQBUw1fCk5QfJ2wV",
+              "name": "get_order_status",
+              "input": {
+                "orderId": "ORD456"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "{\"orderId\":\"ORD456\",\"status\":\"delivered\",\"eta\":\"2026-06-15\",\"items\":[\"Cotton Crew T-Shirt\"]}",
+              "tool_use_id": "toolu_01GcNT6PAQBUw1fCk5QfJ2wV"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "Great! Here are your order details:\n\n**Order ID:** ORD456  \n**Status:** Delivered ✓  \n**Item:** Cotton Crew T-Shirt  \n**ETA:** 2026-06-15\n\nYour order has been delivered! Is there anything else I can help you with?"
+        }
+      ]
+    }
+  }
+}

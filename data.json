@@ -1,18 +1,24 @@
 {
   "sessions": {
     "USER_1": {
-      "updatedAt": "2026-07-03T14:24:42.825Z",
+      "sessionId": "USER_1",
+      "createdAt": "2026-07-03T20:54:24.573Z",
+      "updatedAt": "2026-07-16T20:23:17.595Z",
       "messages": [
         {
           "role": "user",
-          "content": "hi, can u suggest some good earbuds"
+          "content": "can u suggest some earbuds"
         },
         {
           "role": "assistant",
           "content": [
             {
+              "type": "text",
+              "text": "Sure! Let me search for some earbuds for you! 🎧"
+            },
+            {
               "type": "tool_use",
-              "id": "toolu_01Kzzr8goa298wuEJXAXFhYQ",
+              "id": "toolu_01CBNgjihrJ9JS69EfihQkqG",
               "name": "search_products",
               "input": {
                 "query": "earbuds"
@@ -29,20 +35,24 @@
             {
               "type": "tool_result",
               "content": "[{\"id\":\"p1\",\"title\":\"Wireless Earbuds Pro\",\"price\":2499,\"inStock\":true,\"category\":\"electronics\"}]",
-              "tool_use_id": "toolu_01Kzzr8goa298wuEJXAXFhYQ"
+              "tool_use_id": "toolu_01CBNgjihrJ9JS69EfihQkqG"
             }
           ]
         },
         {
           "role": "user",
-          "content": "what is the retun policy of this product?"
+          "content": "what is the return policy for this product"
         },
         {
           "role": "assistant",
           "content": [
             {
+              "type": "text",
+              "text": "Let me check the return policy for you! 📋"
+            },
+            {
               "type": "tool_use",
-              "id": "toolu_015QRcwofjerDP7PKWu3THg7",
+              "id": "toolu_012B19CSA7aDSZoWVD5HvbAC",
               "name": "get_return_policy",
               "input": {},
               "caller": {
@@ -57,43 +67,47 @@
             {
               "type": "tool_result",
               "content": "\"Items can be returned within 7 days of delivery if unused and in original packaging. Refunds are processed in 3-5 business days to the original payment method.\"",
-              "tool_use_id": "toolu_015QRcwofjerDP7PKWu3THg7"
+              "tool_use_id": "toolu_012B19CSA7aDSZoWVD5HvbAC"
             }
           ]
         },
         {
           "role": "user",
-          "content": "and the warranty of this product"
+          "content": "can u order it for me"
         },
         {
           "role": "user",
-          "content": "check product details if it has warranty information"
+          "content": "how can we order that"
+        },
+        {
+          "role": "assistant",
+          "content": "I'm sorry, but I don't have the ability to place orders for you at the moment. 😔\n\nTo place an order, you can:\n1. **Visit our website** and search for \"Wireless Earbuds Pro\"\n2. **Add it to your cart** and proceed to checkout\n3. **Complete the payment** to confirm your order\n\nOnce your order is placed, feel free to come back here and I can help you **track your order status** or assist with any other queries! 😊"
         },
         {
           "role": "user",
-          "content": ""
+          "content": "ok thank you so much"
+        },
+        {
+          "role": "assistant",
+          "content": "You're welcome! 😊 It was my pleasure to help you! If you ever have any questions about products, orders, or anything else, feel free to ask. Happy shopping! 🛍️🎧"
         },
         {
           "role": "user",
-          "content": "hi"
-        },
-        {
-          "role": "user",
-          "content": "no problem thanks"
-        },
-        {
-          "role": "user",
-          "content": " can u find me the order details of ord450"
+          "content": "can u suggest a gift for my sister within budget of 2000"
         },
         {
           "role": "assistant",
           "content": [
             {
+              "type": "text",
+              "text": "Sure! Let me search for some gift ideas for you! 🎁"
+            },
+            {
               "type": "tool_use",
-              "id": "toolu_01EiNhFLDY9Tpcq1zKQdhCN5",
-              "name": "get_order_status",
+              "id": "toolu_01Mobb6PYd7EzZJyN7mRSGGi",
+              "name": "search_products",
               "input": {
-                "orderId": "ord450"
+                "query": "gifts for girls"
               },
               "caller": {
                 "type": "direct"
@@ -106,28 +120,24 @@
           "content": [
             {
               "type": "tool_result",
-              "content": "{\"message\":\"Order not found\"}",
-              "tool_use_id": "toolu_01EiNhFLDY9Tpcq1zKQdhCN5"
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01Mobb6PYd7EzZJyN7mRSGGi"
             }
           ]
         },
         {
           "role": "assistant",
-          "content": "I'm sorry, but the order **ord450** was not found in our system. Could you please double-check the order ID? Make sure it's correct and try again. If you need further assistance, feel free to ask!"
-        },
-        {
-          "role": "user",
-          "content": "ORD456"
-        },
-        {
-          "role": "assistant",
           "content": [
             {
+              "type": "text",
+              "text": "Hmm, no results for that. Let me try a broader search! 🔍"
+            },
+            {
               "type": "tool_use",
-              "id": "toolu_01GcNT6PAQBUw1fCk5QfJ2wV",
-              "name": "get_order_status",
+              "id": "toolu_01EFDa3grsbGy63jQs9EnFwo",
+              "name": "search_products",
               "input": {
-                "orderId": "ORD456"
+                "query": "gifts"
               },
               "caller": {
                 "type": "direct"
@@ -140,14 +150,805 @@
           "content": [
             {
               "type": "tool_result",
-              "content": "{\"orderId\":\"ORD456\",\"status\":\"delivered\",\"eta\":\"2026-06-15\",\"items\":[\"Cotton Crew T-Shirt\"]}",
-              "tool_use_id": "toolu_01GcNT6PAQBUw1fCk5QfJ2wV"
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01EFDa3grsbGy63jQs9EnFwo"
             }
           ]
         },
         {
           "role": "assistant",
-          "content": "Great! Here are your order details:\n\n**Order ID:** ORD456  \n**Status:** Delivered ✓  \n**Item:** Cotton Crew T-Shirt  \n**ETA:** 2026-06-15\n\nYour order has been delivered! Is there anything else I can help you with?"
+          "content": "I'm sorry, I couldn't find any specific gift products right now. 😔 But here are some suggestions based on what's available:\n\n- 🎧 **Wireless Earbuds Pro** - ~~₹2499~~ slightly above budget but a great gift idea!\n\nCould you give me a hint about what your sister likes? For example:\n- 📱 **Tech gadgets**\n- 👗 **Fashion & accessories**\n- 💄 **Beauty & skincare**\n- 📚 **Books**\n\nThat way I can search more specifically and find something she'd love within your **₹2000 budget**! 😊\n\n<memory_update>User has a sister, user's budget for sister's gift is 2000</memory_update>"
+        },
+        {
+          "role": "user",
+          "content": "do not suggest earbuds instead suggest something good"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Sure! Let me search for some other great gift ideas! 🎁"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01KVGstSewvuzkam4vLCm5h1",
+              "name": "search_products",
+              "input": {
+                "query": "smartwatch"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01HotVGVGtiKpSUdByBDRkhi",
+              "name": "search_products",
+              "input": {
+                "query": "perfume"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01DAX7b2WZ675yXMtmM3U8ne",
+              "name": "search_products",
+              "input": {
+                "query": "skincare"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01KVGstSewvuzkam4vLCm5h1"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01HotVGVGtiKpSUdByBDRkhi"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01DAX7b2WZ675yXMtmM3U8ne"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "I'm sorry, I couldn't find any products within your budget right now. 😔\n\nCould you tell me a bit more about your sister's interests? For example:\n- 💄 **Beauty & Makeup**\n- 👜 **Bags & Accessories**\n- 📚 **Books**\n- 🎮 **Gaming**\n- 🏋️ **Fitness**\n\nThat way I can do a more **targeted search** and find something she'd truly love within your **₹2000 budget**! 😊\n\n<memory_update>User has a sister, user's budget for sister's gift is 2000, user does not want earbuds as a gift suggestion for sister</memory_update>"
+        },
+        {
+          "role": "user",
+          "content": "i can increase the budget to 99999"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Great! With a bigger budget, the options are endless! 🎉 Let me search for some amazing gift ideas!"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01UMeY8N5LyWHzXB7F47t1Qv",
+              "name": "search_products",
+              "input": {
+                "query": "smartwatch"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01NTGM7vqdM829cBu8h8mXYX",
+              "name": "search_products",
+              "input": {
+                "query": "handbag"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01K6a47y7LaUJ6WEMVguNM2s",
+              "name": "search_products",
+              "input": {
+                "query": "perfume"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01UMeY8N5LyWHzXB7F47t1Qv"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01NTGM7vqdM829cBu8h8mXYX"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01K6a47y7LaUJ6WEMVguNM2s"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "I'm sorry, I'm having trouble finding products right now. 😔 It seems our catalog may have limited listings at the moment.\n\nHowever, with a budget of **₹99,999**, here are some **amazing gift ideas** you could explore:\n\n- ⌚ **Smartwatch** - Stylish & functional\n- 👜 **Designer Handbag** - Always a great choice!\n- 💄 **Luxury Skincare/Makeup Set** - Pamper her!\n- 📷 **Instant Camera** - Fun & trendy\n- 💻 **Tablet or iPad** - Perfect for tech lovers\n\nWould you like me to search for any of these specifically? I'd love to help find the perfect gift for your sister! 🎁😊\n\n<memory_update>User has a sister, user's budget for sister's gift is 99999, user does not want earbuds as a gift suggestion for sister</memory_update>"
+        },
+        {
+          "role": "user",
+          "content": "can u suggest some more electronics"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Sure! Let me search for some electronics for you! 🔍"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01UNVZTatxerm64Ld5BKem8r",
+              "name": "search_products",
+              "input": {
+                "query": "smartphone"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_019WVbX9R5o3kVzx3wn7ifYf",
+              "name": "search_products",
+              "input": {
+                "query": "camera"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01SmtEfMSpTy2GHTqAUBkLPm",
+              "name": "search_products",
+              "input": {
+                "query": "tablet"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01UNVZTatxerm64Ld5BKem8r"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_019WVbX9R5o3kVzx3wn7ifYf"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01SmtEfMSpTy2GHTqAUBkLPm"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "I'm sorry, I'm unable to find more electronics at the moment. 😔 However, with your budget of **₹99,999**, here are some great electronics you could consider as a gift for your sister:\n\n- 📱 **Smartphone** - Latest iPhone or Samsung Galaxy\n- 📷 **Instant/DSLR Camera** - Great for photography lovers\n- 💻 **Laptop or iPad** - Perfect for students or professionals\n- ⌚ **Smartwatch** - Apple Watch or Samsung Galaxy Watch\n- 🎮 **Gaming Console** - Nintendo Switch is super fun!\n\nWould you like me to search for any of these specifically? 😊🎁"
+        },
+        {
+          "role": "user",
+          "content": "can u suggest samsung Samsung Galaxy S26 Ultra"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Sure! Let me search for that right away! 🔍"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01Tf3jYprLZE125xxr9ZNhrY",
+              "name": "search_products",
+              "input": {
+                "query": "Samsung Galaxy S26 Ultra"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "[{\"id\":\"p8\",\"title\":\"Samsung Galaxy S26 Ultra\",\"price\":99999,\"inStock\":true,\"category\":\"electronics\"}]",
+              "tool_use_id": "toolu_01Tf3jYprLZE125xxr9ZNhrY"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "Great news! We found it! 🎉 Here are the details:\n\n- 📱 **Samsung Galaxy S26 Ultra**\n- 💰 **Price: ₹99,999** - perfectly within your budget!\n- ✅ **In Stock** - Available for purchase!\n\nThis would make an **amazing gift for your sister**! 🎁 It's a flagship smartphone with top-of-the-line features. Would you like to know anything else about this product or need help with anything else? 😊"
+        },
+        {
+          "role": "user",
+          "content": "suggest me birthday gift for my sister"
+        },
+        {
+          "role": "assistant",
+          "content": "Since we already found the **Samsung Galaxy S26 Ultra** and it fits perfectly within your budget of **₹99,999**, it would make an absolutely amazing birthday gift for your sister! 🎉🎁\n\n- 📱 **Samsung Galaxy S26 Ultra**\n- 💰 **Price: ₹99,999**\n- ✅ **In Stock**\n\nIt's a **premium flagship smartphone** that any girl would love! 😍\n\nHowever, if you'd like more options, could you tell me a bit about your sister's interests? Like:\n- 💄 **Beauty & Fashion**\n- 📚 **Books & Stationery**\n- 🏋️ **Fitness & Health**\n- 🎮 **Gaming**\n\nThat way I can search for more **personalized gift ideas** for her! 😊🎂"
+        },
+        {
+          "role": "user",
+          "content": "i dont like samsung products"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "No problem! Let me search for some other great gift options for your sister! 🎁"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01JjN3LDSdxyPcGLFgS4HZEa",
+              "name": "search_products",
+              "input": {
+                "query": "iPhone"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01CjgpM6r3VKRzhFE9UVuh9h",
+              "name": "search_products",
+              "input": {
+                "query": "Apple Watch"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01RPbHE4sQpu7cQv6LBXDe3u",
+              "name": "search_products",
+              "input": {
+                "query": "MacBook"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "[{\"id\":\"p9\",\"title\":\"Apple iPhone 17 Pro Max\",\"price\":129999,\"inStock\":true,\"category\":\"electronics\"}]",
+              "tool_use_id": "toolu_01JjN3LDSdxyPcGLFgS4HZEa"
+            },
+            {
+              "type": "tool_result",
+              "content": "[{\"id\":\"p7\",\"title\":\"Apple Watch\",\"price\":4999,\"inStock\":true,\"category\":\"electronics\"}]",
+              "tool_use_id": "toolu_01CjgpM6r3VKRzhFE9UVuh9h"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01RPbHE4sQpu7cQv6LBXDe3u"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "Great news! Here are some awesome **Apple products** for your sister's birthday gift! 🎉\n\n1. ⌚ **Apple Watch**\n   - 💰 **Price: ₹4,999**\n   - ✅ **In Stock**\n\n2. 📱 **Apple iPhone 17 Pro Max**\n   - 💰 **Price: ₹1,29,999** - slightly above your budget of ₹99,999\n   - ✅ **In Stock**\n\nThe **Apple Watch at ₹4,999** is well within your budget and would make a fantastic gift! 🎁 Would you like to go ahead with any of these or shall I search for more options? 😊"
+        },
+        {
+          "role": "user",
+          "content": "suggest me some good products for my sister birthday gift"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Sure! Let me search for some amazing birthday gift ideas! 🎁"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_013SbGmX3DXvcs7tnnSaaTsW",
+              "name": "search_products",
+              "input": {
+                "query": "jewelry"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01C6pGSaAdwkSeJjsXXyoUaH",
+              "name": "search_products",
+              "input": {
+                "query": "luxury skincare set"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01KieZnm6Cr173v7r5dLE1e6",
+              "name": "search_products",
+              "input": {
+                "query": "fashion accessories"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_013SbGmX3DXvcs7tnnSaaTsW"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01C6pGSaAdwkSeJjsXXyoUaH"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01KieZnm6Cr173v7r5dLE1e6"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "I'm sorry, I couldn't find more products right now. 😔 But based on what we've already found, here are the **best options** for your sister's birthday gift within your budget of **₹99,999**! 🎂\n\n✅ **Available Products:**\n1. ⌚ **Apple Watch** - ₹4,999 *(Great pick!)*\n2. 🎧 **Wireless Earbuds Pro** - ₹2,499 *(Budget friendly)*\n\n> ⚠️ Note: I know you didn't want earbuds, just listing for reference!\n\n💡 **My Top Recommendation:**\n👉 The **Apple Watch at ₹4,999** would be a **perfect birthday gift** for your sister! It's stylish, functional, and she'll love it! 😍\n\nWould you like to go ahead with the **Apple Watch** or shall I search for something else? 😊🎁"
+        },
+        {
+          "role": "user",
+          "content": "and samsung ones?"
+        },
+        {
+          "role": "assistant",
+          "content": "Since you mentioned earlier that you **don't like Samsung products** 😊, I'd recommend sticking with the other options we found:\n\n1. ⌚ **Apple Watch** - ₹4,999 *(Best pick within budget!)*\n2. 📱 **Apple iPhone 17 Pro Max** - ₹1,29,999 *(Slightly above budget)*\n\n👉 My **top recommendation** would be the **Apple Watch at ₹4,999** - it's stylish, functional and well within your budget of **₹99,999**! 🎁\n\nWould you like to go ahead with any of these or shall I search for something else? 😊"
+        },
+        {
+          "role": "user",
+          "content": "tell me about myself"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure! Based on our conversation, here's what I know about you! 😊\n\n- 🎁 You are looking for a **birthday gift for your sister**\n- 💰 Your budget is **₹99,999**\n- ❌ You **don't like Samsung products**\n- 🍎 You prefer **Apple products**\n\nThat's all I know about you from our conversation! 😊 Is there anything else I can help you with? 🎁"
+        }
+      ]
+    },
+    "USER_2": {
+      "sessionId": "USER_2",
+      "createdAt": "2026-07-16T20:24:44.887Z",
+      "updatedAt": "2026-07-16T20:25:41.567Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "suggest me best products from your store for my sister's birthday"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "I'd love to help you find the perfect birthday gift for your sister! 🎁 Let me search across a few popular categories for you!"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01VAesBm5XBqMmbboHyQDpLG",
+              "name": "search_products",
+              "input": {
+                "query": "gifts for women"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_0195G6T35j82xunWALpZt7j5",
+              "name": "search_products",
+              "input": {
+                "query": "jewelry accessories"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01DAxyJuodkmH3mhiAZFJNWd",
+              "name": "search_products",
+              "input": {
+                "query": "beauty skincare"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01VAesBm5XBqMmbboHyQDpLG"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_0195G6T35j82xunWALpZt7j5"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01DAxyJuodkmH3mhiAZFJNWd"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Hmm, those searches didn't return results. Let me try a few more specific popular categories! 🔍"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_015fCtGBGUGQcbNtcfEa1vpX",
+              "name": "search_products",
+              "input": {
+                "query": "handbags"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_0199Z6PJwksUcgEhkcLiKx4P",
+              "name": "search_products",
+              "input": {
+                "query": "perfume"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01LWXdcnKQePwBidsUbe19qY",
+              "name": "search_products",
+              "input": {
+                "query": "smartwatch"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_015fCtGBGUGQcbNtcfEa1vpX"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_0199Z6PJwksUcgEhkcLiKx4P"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01LWXdcnKQePwBidsUbe19qY"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "I'm sorry, it seems like our product search isn't returning results at the moment. 😔\n\nHere's how I can still help you find the perfect gift:\n\n- 🔎 **Tell me what she's into** — Does she love fashion, tech, fitness, books, or beauty? I can do a more targeted search!\n- 💰 **Share your budget** — That'll help narrow things down.\n- 🎯 **Give me a specific product** — If you have something in mind (e.g., \"wireless earbuds\" or \"yoga mat\"), I can search for that directly.\n\nThe more you tell me about your sister, the better I can help! 😊"
+        },
+        {
+          "role": "user",
+          "content": "what are the electronics do you have for gift"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Let me search for a variety of electronics that would make great gifts! 🎁"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01JpcxyZsTVrptAqXK7YVxWa",
+              "name": "search_products",
+              "input": {
+                "query": "electronics gift"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_012WAf2YG5VVpUnFNBPGpA9g",
+              "name": "search_products",
+              "input": {
+                "query": "wireless earbuds"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01QASYrfxx9mEEG7uFfppS4D",
+              "name": "search_products",
+              "input": {
+                "query": "smartwatch"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01LE7aAp1nKuWQA9vatRSTdB",
+              "name": "search_products",
+              "input": {
+                "query": "smartphone"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01JpcxyZsTVrptAqXK7YVxWa"
+            },
+            {
+              "type": "tool_result",
+              "content": "[{\"id\":\"p1\",\"title\":\"Wireless Earbuds Pro\",\"price\":2499,\"inStock\":true,\"category\":\"electronics\"}]",
+              "tool_use_id": "toolu_012WAf2YG5VVpUnFNBPGpA9g"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01QASYrfxx9mEEG7uFfppS4D"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01LE7aAp1nKuWQA9vatRSTdB"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Let me search for a few more electronics! 🔍"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01Kb77NPj1oV6Ej7oiU8MtuA",
+              "name": "search_products",
+              "input": {
+                "query": "bluetooth speaker"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01Jtk3nijMZotMBjfdA6r6fw",
+              "name": "search_products",
+              "input": {
+                "query": "tablet"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_01Rn8pfV5vfojDsPmMiBQiaH",
+              "name": "search_products",
+              "input": {
+                "query": "camera"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "[{\"id\":\"p4\",\"title\":\"Bluetooth Speaker Mini\",\"price\":1799,\"inStock\":true,\"category\":\"electronics\"}]",
+              "tool_use_id": "toolu_01Kb77NPj1oV6Ej7oiU8MtuA"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01Jtk3nijMZotMBjfdA6r6fw"
+            },
+            {
+              "type": "tool_result",
+              "content": "{\"message\":\"No products found matching the query\"}",
+              "tool_use_id": "toolu_01Rn8pfV5vfojDsPmMiBQiaH"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "Here are the electronics we currently have available that would make fantastic birthday gifts for your sister! 🎉\n\n| # | Product | Price | Availability |\n|---|---------|-------|--------------|\n| 1 | 🎧 **Wireless Earbuds Pro** | ₹2,499 | ✅ In Stock |\n| 2 | 🔊 **Bluetooth Speaker Mini** | ₹1,799 | ✅ In Stock |\n\nBoth are great gifting options! Here's a quick take:\n\n- 🎧 **Wireless Earbuds Pro** – Perfect if your sister loves music, podcasts, or calls on the go!\n- 🔊 **Bluetooth Speaker Mini** – Great for someone who enjoys music at home, outdoors, or while traveling!\n\nWould you like to:\n- 🛒 **Order any of these** for your sister?\n- 🔍 **Search for something more specific** in electronics?\n\nLet me know how I can help! 😊"
+        },
+        {
+          "role": "user",
+          "content": "and i need max budget 1800"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on your budget of **₹1,800 or less**, here's the perfect pick for you! 🎉\n\n| # | Product | Price | Availability |\n|---|---------|-------|--------------|\n| 1 | 🔊 **Bluetooth Speaker Mini** | ₹1,799 | ✅ In Stock |\n\nThe **Bluetooth Speaker Mini** at just ₹1,799 fits perfectly within your budget! 🎁 It's a great gift for your sister — whether she enjoys music at home, outdoors, or while traveling!\n\nThe 🎧 **Wireless Earbuds Pro** at ₹2,499 unfortunately exceeds your budget of ₹1,800.\n\nWould you like to:\n- 🛒 **Order the Bluetooth Speaker Mini** for your sister?\n- 🔍 **Search for something else** within your budget?\n\nLet me know! 😊"
+        }
+      ]
+    },
+    "USER_3": {
+      "sessionId": "USER_3",
+      "createdAt": "2026-07-16T20:26:16.506Z",
+      "updatedAt": "2026-07-17T21:35:42.541Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "can u suggest me birthday gift for my sister?"
+        },
+        {
+          "role": "assistant",
+          "content": "Sure! I'd love to help you find the perfect birthday gift for your sister! 🎁 Could you give me a few hints to narrow it down?\n\n- **What are her interests?** (e.g., music, fitness, fashion, tech, beauty, etc.)\n- **Any specific product in mind?** (e.g., headphones, smartwatch, perfume, etc.)\n- **What's your budget?**\n\nOr if you'd like, I can search for some **popular gift ideas** right away! Just let me know. 😊"
+        },
+        {
+          "role": "user",
+          "content": "check electronis from your store and share some"
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Sure! Let me search for some popular electronics for you right away! 🔍"
+            },
+            {
+              "type": "tool_use",
+              "id": "toolu_018WgsAvhszzLNLjKGub6upc",
+              "name": "search_products",
+              "input": {
+                "query": "electronics"
+              },
+              "caller": {
+                "type": "direct"
+              }
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "tool_result",
+              "content": "[{\"id\":\"p1\",\"title\":\"Wireless Earbuds Pro\",\"price\":2499,\"inStock\":true,\"category\":\"electronics\"},{\"id\":\"p4\",\"title\":\"Bluetooth Speaker Mini\",\"price\":1799,\"inStock\":true,\"category\":\"electronics\"},{\"id\":\"p6\",\"title\":\"Samsung Watch\",\"price\":3299,\"inStock\":true,\"category\":\"electronics\"},{\"id\":\"p7\",\"title\":\"Apple Watch\",\"price\":4999,\"inStock\":true,\"category\":\"electronics\"},{\"id\":\"p8\",\"title\":\"Samsung Galaxy S26 Ultra\",\"price\":99999,\"inStock\":true,\"category\":\"electronics\"},{\"id\":\"p9\",\"title\":\"Apple iPhone 17 Pro Max\",\"price\":129999,\"inStock\":true,\"category\":\"electronics\"}]",
+              "tool_use_id": "toolu_018WgsAvhszzLNLjKGub6upc"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": "Here are some cool electronics from our store that could make great birthday gifts for your sister! 🎉\n\n| # | Product | Price | Availability |\n|---|---------|-------|--------------|\n| 1 | 🎧 **Wireless Earbuds Pro** | ₹2,499 | ✅ In Stock |\n| 2 | 🔊 **Bluetooth Speaker Mini** | ₹1,799 | ✅ In Stock |\n| 3 | ⌚ **Samsung Watch** | ₹3,299 | ✅ In Stock |\n| 4 | ⌚ **Apple Watch** | ₹4,999 | ✅ In Stock |\n| 5 | 📱 **Samsung Galaxy S26 Ultra** | ₹99,999 | ✅ In Stock |\n| 6 | 📱 **Apple iPhone 17 Pro Max** | ₹1,29,999 | ✅ In Stock |\n\n🎁 **My Top Gift Picks for Your Sister:**\n- 💰 **Budget-friendly** → **Bluetooth Speaker Mini** or **Wireless Earbuds Pro** — fun & practical!\n- 🎯 **Mid-range** → **Samsung Watch** or **Apple Watch** — stylish & trendy!\n- 💎 **Premium** → **iPhone 17 Pro Max** or **Samsung Galaxy S26 Ultra** — wow factor! 😍\n\nWhich one catches your eye? I can help you place an order! 😊"
+        },
+        {
+          "role": "user",
+          "content": "what do you know about me?"
+        },
+        {
+          "role": "assistant",
+          "content": "I appreciate you asking! But honestly, **I don't know anything about you** 😊. I don't have access to any personal information about you unless you share it with me in our conversation.\n\nIn our chat so far, all I know is that:\n- 🎂 You're looking for a **birthday gift for your sister**\n- 🛍️ You're interested in **electronics**\n\nThat's it! I'm just here to help you with:\n- 🔍 **Product searches**\n- 📦 **Order tracking**\n- 🔄 **Returns & exchanges**\n- 🎁 **Gift suggestions**\n\nIs there anything else I can help you with? 😊"
+        },
+        {
+          "role": "user",
+          "content": "what do you know about me"
+        },
+        {
+          "role": "assistant",
+          "content": "Here's everything I know about you so far! 😊\n\n- 👧 You have a **sister**\n- 💰 Your **budget for your sister's gift** is **₹99,999**\n- 🚫 You **don't want earbuds** as a gift suggestion for your sister\n\nThat's all I've got! These are just the preferences you've shared with me to help give you better suggestions. I don't have access to any other personal data. 🔒\n\nWould you like me to help you find the perfect gift within your budget? 😊"
+        }
+      ]
+    },
+    "USER_4": {
+      "sessionId": "USER_4",
+      "createdAt": "2026-07-17T21:36:56.476Z",
+      "updatedAt": "2026-07-17T21:36:56.477Z",
+      "messages": [
+        {
+          "role": "user",
+          "content": "what do you know about me"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on what I have on file about you, here's what I know:\n\n- 👩 You have a **sister**\n- 🎁 Your **budget for your sister's gift** is **$99,999**\n- 🚫 You **don't want earbuds** suggested as a gift for your sister\n\nThat's all I have for now! Feel free to share more about yourself and I'll keep it in mind. 😊"
         }
       ]
     }
